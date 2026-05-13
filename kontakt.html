@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt | Plastovávýroba.cz</title>
+<meta name="description" content="Kontaktujte nás — Miroslav Eger, Olomouc. Telefon 737 529 939, email M.Eger@email.cz. Plastové výrobky z polypropylenu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<style>
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  .contact-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+  }
+  .contact-card h3 {
+    margin-top: 0;
+    color: var(--color-accent);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+    border: 0;
+    padding: 0;
+  }
+  .big-tel {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+  }
+  .big-tel:hover { color: var(--color-accent); }
+  .big-email {
+    display: inline-block;
+    font-size: 1.25rem;
+    color: var(--color-accent);
+    word-break: break-all;
+  }
+  .map-embed {
+    aspect-ratio: 16/9;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-top: 2rem;
+    border: 1px solid var(--color-border);
+  }
+  .map-embed iframe { width: 100%; height: 100%; border: 0; }
+  @media (max-width: 768px) {
+    .contact-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a href="/" class="logo" aria-label="Plastovávýroba.cz — domů">
+      <span class="logo__mark">PV</span>
+      <span class="logo__text">plastová<span class="muted">výroba</span>.cz</span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="main-nav">
+      <a href="/bazeny.html">Bazény</a>
+      <a href="/nadrze.html">Nádrže</a>
+      <a href="/sachty.html">Šachty</a>
+      <a href="/odlucovace.html">Odlučovače</a>
+      <a href="/kontakt.html" class="cta-btn">Poptávka</a>
+    </nav>
+  </div>
+</header>
+
+<section class="subhero">
+  <div class="container">
+    <nav class="breadcrumbs"><a href="/">Úvod</a><span class="sep">›</span>Kontakt</nav>
+    <h1>Kontakt</h1>
+    <p class="section-lead" style="margin-top:1rem;">Zavolejte, napište nebo se zastavte. Připravíme cenovou nabídku obvykle do 24 hodin.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Telefon</h3>
+        <a href="tel:+420737529939" class="big-tel">737 529 939</a>
+        <p class="muted">Volejte pondělí–pátek, 8:00–17:00. Mimo otevírací dobu nám pošlete SMS nebo email a my se ozveme.</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Email</h3>
+        <a href="mailto:M.Eger@email.cz" class="big-email">M.Eger@email.cz</a>
+        <p class="muted" style="margin-top:0.75rem;">Pro rychlé vyřízení uveďte typ produktu, požadované rozměry a místo realizace.</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Adresa / Provozovna</h3>
+        <p>
+          <strong style="color:#fff;font-size:1.15rem;">Miroslav Eger</strong><br>
+          Jablonského 268/65<br>
+          779 00 Olomouc<br>
+          Česká republika
+        </p>
+        <p style="margin-top:1rem;">
+          <a href="https://mapy.cz/zakladni?q=Jablonsk%C3%A9ho+268%2F65%2C+Olomouc" target="_blank" rel="noopener" class="cta-btn cta-btn--ghost">Otevřít v Mapy.cz →</a>
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Fakturační údaje</h3>
+        <p>
+          <strong>IČO:</strong> 483 85 069<br>
+          <strong>Provozovatel:</strong> Miroslav Eger
+        </p>
+      </div>
+    </div>
+
+    <div class="map-embed">
+      <iframe
+        src="https://frame.mapy.cz/s/cugofocojo"
+        loading="lazy"
+        title="Mapa — Jablonského 268/65, Olomouc"
+        allowfullscreen></iframe>
+    </div>
+
+    <div class="cta-block">
+      <h2>Nezávazná cenová nabídka</h2>
+      <p>Stačí poslat základní informace o vašem projektu — typ produktu, přibližné rozměry a místo realizace.</p>
+      <div class="actions">
+        <a href="tel:+420737529939" class="cta-btn cta-btn--large">📞 737 529 939</a>
+        <a href="mailto:M.Eger@email.cz?subject=Pozadavek%20na%20nabidku" class="cta-btn cta-btn--ghost cta-btn--large">Napsat email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="logo" style="margin-bottom:1rem;"><span class="logo__mark">PV</span><span class="logo__text">plastová<span class="muted">výroba</span>.cz</span></div>
+        <p>Výroba plastových bazénů, podzemních nádrží, žump, septiků, vodoměrných šachet a odlučovačů tuku z polypropylenu.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produkty</h4>
+        <ul>
+          <li><a href="/bazeny.html">Bazény</a></li>
+          <li><a href="/nadrze.html">Polypropylenové nádrže</a></li>
+          <li><a href="/nadrze-valcove.html">Válcové jímky &amp; žumpy</a></li>
+          <li><a href="/nadrze-hranate.html">Hranaté nádrže</a></li>
+          <li><a href="/sachty.html">Vodoměrné šachty</a></li>
+          <li><a href="/odlucovace.html">Odlučovače tuku</a></li>
+          <li><a href="/nadrze-osazeni.html">Postup osazení</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <p><strong style="color:#fff;">Miroslav Eger</strong><br>Jablonského 268/65<br>779 00 Olomouc<br>IČO: 483 85 069</p>
+        <p style="margin-top:1rem;"><a href="tel:+420737529939" style="color:var(--color-accent);font-weight:600;">737 529 939</a><br><a href="mailto:M.Eger@email.cz">M.Eger@email.cz</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2007–2026 plastovavyroba.cz · Všechna práva vyhrazena</div>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plastovavyroba.vercel.app/sitemap.xml

@@ -1,0 +1,17 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/Default.aspx", "destination": "/", "permanent": true },
+    { "source": "/Bazeny.aspx", "destination": "/bazeny", "permanent": true },
+    { "source": "/BazenyFoto.aspx", "destination": "/bazeny", "permanent": true },
+    { "source": "/Odlucovace.aspx", "destination": "/odlucovace", "permanent": true },
+    { "source": "/Sachty.aspx", "destination": "/sachty", "permanent": true },
+    { "source": "/SachtyNakres.aspx", "destination": "/sachty", "permanent": true },
+    { "source": "/Nadrze.aspx", "destination": "/nadrze", "permanent": true },
+    { "source": "/NadrzeValcove.aspx", "destination": "/nadrze-valcove", "permanent": true },
+    { "source": "/NadrzeKulateFoto.aspx", "destination": "/nadrze-valcove", "permanent": true },
+    { "source": "/NadrzeHranate.aspx", "destination": "/nadrze-hranate", "permanent": true },
+    { "source": "/NadrzeHranateFoto.aspx", "destination": "/nadrze-hranate", "permanent": true },
+    { "source": "/NadrzeOsazeni.aspx", "destination": "/nadrze-osazeni", "permanent": true }
+  ]
+}
